@@ -1,7 +1,19 @@
-install langchain
-install dotenv
-install streamlit
-install langchain-groq
-install langchain-community
-install langgraph
-install pydantic
+## 🔐 Environment Variables Setup (.env)
+
+This project uses environment variables to store API keys securely.
+
+### 📁 Step 1: Create a `.env` file in root directory
+.env
+### 📌 Step 2: Add your API keys inside `.env`
+
+```env id="envkeys"
+GROQ_API_KEY=your_groq_api_key_here
+SERPER_API_KEY=your_serper_api_key_here
+
+pip install 
+streamlit
+langchain
+langgraph
+langchain-groq
+langchain-community
+python-dotenv
