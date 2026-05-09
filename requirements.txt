@@ -1,0 +1,7 @@
+install langchain
+install dotenv
+install streamlit
+install langchain-groq
+install langchain-community
+install langgraph
+install pydantic
